@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daylight | Your Study Space</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#">☀ Daylight</a>
+    <span class="tagline">a little space to focus</span>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <p class="eyebrow">YOUR PERSONAL STUDY SPACE</p>
+      <h1>Make today count<span>.</span></h1>
+      <p class="subtext">Small steps are still progress. Let's make this a good day.</p>
+      <div class="date" id="today"></div>
+    </section>
+
+    <section class="quote-card">
+      <div>
+        <p class="eyebrow">A LITTLE REMINDER</p>
+        <p class="quote" id="quote">You don't have to be perfect. You just have to begin.</p>
+      </div>
+      <button id="quoteBtn" class="light-button">New quote ↻</button>
+    </section>
+
+
+    <div class="dashboard">
+      <section class="card tasks-card">
+        <div class="section-heading">
+          <div><p class="eyebrow">YOUR DAY</p><h2>My tasks</h2></div>
+          <span class="task-count" id="taskCount">0 completed</span>
+        </div>
+        <form id="taskForm" class="task-form">
+          <input id="taskInput" type="text" placeholder="Add a task for today..." maxlength="90" autocomplete="off">
+          <button type="submit" aria-label="Add task">+</button>
+        </form>
+        <ul id="taskList" class="task-list"></ul>
+        <p id="emptyMessage" class="empty-message">Nothing here yet. Add your first task above ✨</p>
+        <div class="progress-area">
+          <div class="progress-label"><span>Daily progress</span><span id="progressText">0%</span></div>
+          <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+        </div>
+      </section>
+
+      <section class="card timer-card">
+        <p class="eyebrow">FOCUS TIME</p>
+        <h2>Study timer</h2>
+        <p class="timer-note">Take it one session at a time.</p>
+        <div class="timer" id="timer">25:00</div>
+        <div class="timer-buttons">
+          <button id="startBtn" class="primary-button">Start</button>
+          <button id="resetBtn" class="light-button">Reset</button>
+        </div>
+        <p class="timer-tip">Try 25 minutes of focus, then take a short break.</p>
+      </section>
+    </div>
+
+    <footer>Made for your little daily wins ☁</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
